@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.productBox{
+    border: 2px solid black;
+    border-radius: 16px;
+    height: 150px;
+    width: 250px;
+    text-align: center;
+    padding-bottom: 2px;
+}
+
+.price{
+    height: 25px;
+    background-color: goldenrod;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
